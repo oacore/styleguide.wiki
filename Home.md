@@ -1,4 +1,4 @@
 ### Structure
 - [Overview of oacore projects](https://github.com/oacore/styleguide/wiki/Overview-of-projects)
 ### Workflow
-- [Git Flow] (https://github.com/oacore/styleguide/wiki/Git-Flow)
+- [Git Flow](https://github.com/oacore/styleguide/wiki/Git-Flow)
