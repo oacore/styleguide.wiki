@@ -6,3 +6,5 @@
 - [Conventions](https://github.com/oacore/styleguide/wiki/CHARS)
 ### Java
 - [Conventions and best practices to apply](https://github.com/oacore/styleguide/wiki/Java)
+### Python
+- [Python Specification](https://github.com/oacore/styleguide/wiki/Python)
