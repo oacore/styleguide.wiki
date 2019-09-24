@@ -3,4 +3,4 @@
 ### Workflow
 - [Git Flow](https://github.com/oacore/styleguide/wiki/Git-Flow)
 ### CHARS 
-- [CHARS conventions](https://github.com/oacore/styleguide/wiki/CHARS)
+- [Conventions](https://github.com/oacore/styleguide/wiki/CHARS)
