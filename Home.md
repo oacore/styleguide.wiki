@@ -4,3 +4,5 @@
 - [Git Flow](https://github.com/oacore/styleguide/wiki/Git-Flow)
 ### CHARS 
 - [Conventions](https://github.com/oacore/styleguide/wiki/CHARS)
+### Java
+- [Conventions and best practices to apply](https://github.com/oacore/styleguide/wiki/Java)
