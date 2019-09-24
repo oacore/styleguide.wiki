@@ -1,0 +1,1 @@
+For our code in Python you should follow the [PEP8 specifications](https://www.python.org/dev/peps/pep-0008/), if possible integrating a linter that check for this or using an IDE that enforce it is strongly recommended.
