@@ -1,0 +1,3 @@
+![Git flow](https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=515)
+[From the workflow explained by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+> As CHARS is in constant evolvement we are using develop as the branch where we run the workers. For all the other projects please use GitFlow unless otherwise stated.
